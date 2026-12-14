@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="school-bells"/>
+        <attribute name="authors" value="Muxiddinov-Azamxon"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 11:03:05 "/>
+        <attribute name="created" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjEwOjI0OjQ4ICI7MzMyMw=="/>
+        <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjExOjAzOjA1ICI7MTszNDIy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="hour" type="Integer" array="False" size=""/>
+            <declare name="minute" type="Integer" array="False" size=""/>
+            <declare name="length" type="Integer" array="False" size=""/>
+            <declare name="pause" type="Integer" array="False" size=""/>
+            <declare name="lesson" type="Integer" array="False" size=""/>
+            <declare name="t" type="Integer" array="False" size=""/>
+            <declare name="startText" type="String" array="False" size=""/>
+            <declare name="endText" type="String" array="False" size=""/>
+            <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1074;&#1088;&#1077;&#1084;&#1077;&#1085;&#1080;?&quot;" newline="True"/>
+            <input variable="hour"/>
+            <output expression="&quot;&#1050;&#1072;&#1082;&#1072;&#1103; &#1084;&#1080;&#1085;&#1091;&#1090;&#1072;?&quot;" newline="True"/>
+            <input variable="minute"/>
+            <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1083;&#1080;&#1090;&#1089;&#1103; &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="length"/>
+            <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1084;&#1080;&#1085;&#1091;&#1090; &#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072;?&quot;" newline="True"/>
+            <input variable="pause"/>
+            <output expression="&quot;&#1050;&#1072;&#1082;&#1086;&#1081; &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="lesson"/>
+            <assign variable="t" expression="hour * 60 + minute"/>
+            <assign variable="startText" expression="(t - t % 60)/60 &amp; &quot;:&quot; &amp; t % 60"/>
+            <assign variable="endText" expression="((t+length) - (t+length) % 60)/60 &amp; &quot;:&quot; &amp; (t+length) % 60"/>
+            <output expression="&quot;&#1059;&#1088;&#1086;&#1082;1:&quot;&amp; startText &amp;&quot;-&quot;&amp; endText" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
