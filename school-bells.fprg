@@ -4,9 +4,10 @@
         <attribute name="name" value="school-bells"/>
         <attribute name="authors" value="Muxiddinov-Azamxon"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 11:03:05 "/>
+        <attribute name="saved" value="2026-12-16 10:30:50 "/>
         <attribute name="created" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjEwOjI0OjQ4ICI7MzMyMw=="/>
         <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjExOjAzOjA1ICI7MTszNDIy"/>
+        <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTA2OzIwMjYtMTItMTY7IjEwOjMwOjUwICI7MTszNDI4"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -21,16 +22,36 @@
             <declare name="endText" type="String" array="False" size=""/>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1074;&#1088;&#1077;&#1084;&#1077;&#1085;&#1080;?&quot;" newline="True"/>
             <input variable="hour"/>
+            <while expression="hour &lt;= 7 or hour &gt;= 12">
+                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+                <input variable="hour"/>
+            </while>
             <output expression="&quot;&#1050;&#1072;&#1082;&#1072;&#1103; &#1084;&#1080;&#1085;&#1091;&#1090;&#1072;?&quot;" newline="True"/>
             <input variable="minute"/>
+            <while expression="minute &lt;= 0 and minute &gt;= 59">
+                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+                <input variable="minute"/>
+            </while>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1083;&#1080;&#1090;&#1089;&#1103; &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="length"/>
+            <while expression="length &lt;= 30 and length &gt;= 90">
+                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+                <input variable="length"/>
+            </while>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1084;&#1080;&#1085;&#1091;&#1090; &#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072;?&quot;" newline="True"/>
             <input variable="pause"/>
+            <while expression="pause &lt;= 5 and pause &gt;= 30">
+                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+                <input variable="pause"/>
+            </while>
             <output expression="&quot;&#1050;&#1072;&#1082;&#1086;&#1081; &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="lesson"/>
+            <while expression="lesson &lt;= 0 and lesson &gt;= 8">
+                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+                <input variable="lesson"/>
+            </while>
             <assign variable="t" expression="hour * 60 + minute"/>
-            <assign variable="startText" expression="(t - t % 60)/60 &amp; &quot;:&quot; &amp; t % 60"/>
+            <assign variable="startText" expression="(t - t % 60)/60 &amp; &quot;:0&quot; &amp; t % 60"/>
             <assign variable="endText" expression="((t+length) - (t+length) % 60)/60 &amp; &quot;:&quot; &amp; (t+length) % 60"/>
             <output expression="&quot;&#1059;&#1088;&#1086;&#1082;1:&quot;&amp; startText &amp;&quot;-&quot;&amp; endText" newline="True"/>
         </body>
