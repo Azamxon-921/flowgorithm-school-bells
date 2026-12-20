@@ -4,10 +4,10 @@
         <attribute name="name" value="school-bells"/>
         <attribute name="authors" value="Muxiddinov-Azamxon"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-18 11:14:56 "/>
+        <attribute name="saved" value="2026-12-20 10:08:41 "/>
         <attribute name="created" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjEwOjI0OjQ4ICI7MzMyMw=="/>
         <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTEwOzIwMjYtMTItMTQ7IjExOjAzOjA1ICI7MTszNDIy"/>
-        <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTA2OzIwMjYtMTItMTg7IjExOjE0OjU2ICI7NDszNDQy"/>
+        <attribute name="edited" value="TXV4aWRkaW5vdi1BemFteG9uO1BDLTA2OzIwMjYtMTItMjA7IjEwOjA4OjQxICI7NTszNDMy"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -23,32 +23,32 @@
             <declare name="k" type="Integer" array="False" size=""/>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1074;&#1088;&#1077;&#1084;&#1077;&#1085;&#1080;?&quot;" newline="True"/>
             <input variable="hour"/>
-            <while expression="hour &lt;= 7 or hour &gt;= 12">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+            <while expression="hour &lt; 7 or hour &gt; 12">
+                <output expression="&quot;&#1063;&#1072;&#1089; &#1086;&#1090; 7 &#1076;&#1086; 12&quot;" newline="True"/>
                 <input variable="hour"/>
             </while>
             <output expression="&quot;&#1050;&#1072;&#1082;&#1072;&#1103; &#1084;&#1080;&#1085;&#1091;&#1090;&#1072;?&quot;" newline="True"/>
             <input variable="minute"/>
-            <while expression="minute &lt;= 0 and minute &gt;= 59">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+            <while expression="minute &lt; 0 or minute &gt; 59">
+                <output expression="&quot;&#1052;&#1080;&#1085;&#1091;&#1090;&#1099; &#1086;&#1090; 0 &#1076;&#1086; 59&quot;" newline="True"/>
                 <input variable="minute"/>
             </while>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1083;&#1080;&#1090;&#1089;&#1103; &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="length"/>
-            <while expression="length &lt;= 30 and length &gt;= 90">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+            <while expression="length &lt; 30 or length &gt; 90">
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &#1086;&#1090; 30 &#1076;&#1086; 90 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
                 <input variable="length"/>
             </while>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1084;&#1080;&#1085;&#1091;&#1090; &#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072;?&quot;" newline="True"/>
             <input variable="pause"/>
-            <while expression="pause &lt;= 5 and pause &gt;= 30">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+            <while expression="pause &lt; 5 or pause &gt; 30">
+                <output expression="&quot;&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072; &#1086;&#1090; 5 &#1076;&#1086; 30 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
                 <input variable="pause"/>
             </while>
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1091;&#1088;&#1086;&#1082;&#1086;&#1074;?&quot;" newline="True"/>
             <input variable="lesson"/>
-            <while expression="lesson &lt;= 0 and lesson &gt;= 8">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;, &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1077;&#1097;&#1077; &#1088;&#1072;&#1079;&quot;" newline="True"/>
+            <while expression="lesson &lt; 1 or lesson &gt; 8">
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082;&#1086;&#1074; &#1086;&#1090; 1 &#1076;&#1086; 8&quot;" newline="True"/>
                 <input variable="lesson"/>
             </while>
             <assign variable="t" expression="hour * 60 + minute"/>
@@ -82,10 +82,10 @@
                     </then>
                     <else/>
                 </if>
-                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; k &amp; &quot;: &quot; &amp; startText &amp;&quot;-&quot;&amp; endText" newline="True"/>
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; k &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True"/>
                 <assign variable="t" expression="t + length"/>
             </for>
-            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;:&quot; &amp; endText" newline="True"/>
+            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endText" newline="True"/>
         </body>
     </function>
 </flowgorithm>
