@@ -1,4 +1,4 @@
-# flowgoritm-school-bells
+# flowgorithm-school-bells
 # Расписание звонков
 
 ## ТЗ
